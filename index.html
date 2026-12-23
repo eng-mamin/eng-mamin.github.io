@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Professional profile of Eng. Mohamed Amin, architect and project manager with experience in project management, fit-out and healthcare facilities.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mohamedamin01993-dotcom.github.io/mohamed-amin-portfolio/">
+  <meta property="og:title" content="Eng. Mohamed Amin | Architect & Project Manager">
+  <meta property="og:description" content="Professional profile of Eng. Mohamed Amin, architect and project manager with experience in project management, fit-out and healthcare facilities.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://mohamedamin01993-dotcom.github.io/mohamed-amin-portfolio/assets/share-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Eng. Mohamed Amin, Architect and Project Manager">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://mohamedamin01993-dotcom.github.io/mohamed-amin-portfolio/assets/share-image.png">
+  <meta name="twitter:title" content="Eng. Mohamed Amin | Architect & Project Manager">
+  <meta name="twitter:description" content="Professional profile of Eng. Mohamed Amin, architect and project manager with experience in project management, fit-out and healthcare facilities.">
+  <link rel="icon" href="assets/ma-favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <title>Eng. Mohamed Amin | Architect & Project Manager</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+    :root {
+      --ink: #16302c;
+      --muted: #5a706b;
+      --deep: #1c3b36;
+      --brand: #2e5a54;
+      --accent: #2e5a54;
+      --accent-soft: #a9d6cc;
+      --spark: #3f9c8b;
+      --paper: #f6f9f8;
+      --white: #fff;
+      --line: #d7e3df;
+      --radius: 18px;
+      --page: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'IBM Plex Sans Arabic', sans-serif; line-height: 1.8; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .latin { font-family: 'Manrope', sans-serif; direction: ltr; unicode-bidi: isolate; }
+    .wrap { width: min(var(--page), calc(100% - 52px)); margin-inline: auto; }
+    .topbar { position: sticky; z-index: 20; top: 0; background: rgba(255,255,255,.95); color: var(--ink); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
+    .nav { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: flex; align-items: center; gap: 11px; font-size: 17px; font-weight: 700; letter-spacing: -.03em; white-space: nowrap; }
+    .brand-mark { display: block; width: 24px; height: 43px; flex: 0 0 auto; object-fit: contain; }
+    .brand-copy { display: block; }
+    .brand-name { display: block; }
+    .brand small { display: block; margin-top: -7px; color: #5a706b; font: 10px 'Manrope', sans-serif; direction: ltr; letter-spacing: .16em; }
+    .navlinks { display: flex; align-items: center; gap: 29px; color: #3f5f58; font-size: 13px; }
+    .navlinks a { transition: color .2s; }
+    .navlinks a:hover, .navlinks a:focus-visible { color: var(--accent); }
+    .navlinks .nav-cta { padding: 9px 17px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent); color: white; font-size: 12px; transition: background .2s, color .2s; }
+    .navlinks .nav-cta:hover, .navlinks .nav-cta:focus-visible { background: var(--deep); color: white; }
+    .menu-toggle { display: none; border: 1px solid #b9cbc6; border-radius: 9px; padding: 7px 11px; background: transparent; color: var(--ink); cursor: pointer; }
+    .language-toggle { margin-inline-start: auto; border: 1px solid #b9cbc6; border-radius: 999px; padding: 7px 12px; background: transparent; color: var(--ink); cursor: pointer; font: 600 11px 'Manrope', sans-serif; }
+    .language-toggle:hover { border-color: var(--accent); color: var(--accent); }
+
+    .hero { position: relative; overflow: hidden; background: linear-gradient(160deg, #e3efec, #f3f8f6 62%); color: var(--ink); min-height: 608px; display: flex; align-items: center; }
+    .hero::before { position: absolute; content: ''; width: 520px; height: 520px; border: 1px solid rgba(46,90,84,.1); border-radius: 50%; left: -150px; top: -250px; box-shadow: 0 0 0 52px rgba(46,90,84,.03), 0 0 0 104px rgba(46,90,84,.022); }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 42px; padding-block: 79px 92px; position: relative; z-index: 1; }
+    .eyebrow { color: var(--accent); font-size: 12px; font-weight: 600; letter-spacing: .04em; display: flex; align-items: center; gap: 11px; }
+    .eyebrow::before { content: ''; display: inline-block; width: 28px; height: 1px; background: var(--spark); }
+    h1 { margin: 18px 0 12px; font-size: clamp(46px, 6.3vw, 75px); line-height: 1.17; letter-spacing: -.055em; }
+    .role { color: #3f5f58; font-size: 17px; font-weight: 500; margin: 0 0 20px; }
+    .hero-copy { color: var(--muted); font-size: 15px; line-height: 2; max-width: 580px; margin: 0; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button { display: inline-flex; align-items: center; gap: 10px; border-radius: 999px; padding: 11px 20px; font-size: 13px; font-weight: 600; transition: transform .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: var(--accent); color: white; }
+    .button-primary:hover { background: var(--deep); }
+    .button-ghost { border: 1px solid #9db8b1; color: var(--ink); }
+    .button-ghost:hover { background: rgba(46,90,84,.08); }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 39px; color: var(--muted); font-size: 12px; }
+    .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+    .hero-meta svg { color: var(--spark); width: 15px; height: 15px; }
+    .hero-art { min-height: 380px; position: relative; display: grid; place-items: center; }
+    /* The GIF has wide transparent margins, so it is drawn larger than its column and pulled in. */
+    .hero-logo { display: block; width: 540px; max-width: none; height: auto; margin: -60px; }
+
+    .proofbar { background: white; border-bottom: 1px solid var(--line); }
+    .proof-grid { min-height: 112px; display: grid; grid-template-columns: repeat(4, 1fr); align-items: center; }
+    .proof-item { padding: 10px 24px; border-inline-start: 1px solid var(--line); }
+    .proof-item:first-child { border: 0; }
+    .proof-item b { display: block; color: var(--ink); font: 700 23px 'Manrope', sans-serif; letter-spacing: -.04em; }
+    .proof-item span { color: var(--muted); font-size: 11px; }
+
+    section { padding-block: 93px; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 41px; }
+    .section-index { color: var(--accent); font: 700 11px 'Manrope', sans-serif; letter-spacing: .14em; }
+    h2 { margin: 5px 0 0; font-size: clamp(28px, 4vw, 40px); line-height: 1.35; letter-spacing: -.045em; }
+    .section-note { max-width: 415px; margin: 0; color: var(--muted); font-size: 13px; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1.17fr; gap: 76px; align-items: start; }
+    .about-lead { font-size: 21px; line-height: 1.85; font-weight: 500; letter-spacing: -.02em; margin: 0; }
+    .about-detail { color: var(--muted); font-size: 14px; margin: 0; }
+    .credential-row { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+    .pill { padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: #3f5f58; font-size: 11px; }
+
+    .highlights { background: #e8f0ee; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .highlight-card { min-height: 276px; padding: 25px 24px 23px; background: white; border-radius: var(--radius); display: flex; flex-direction: column; border: 1px solid #dbe6e3; transition: transform .25s, box-shadow .25s; }
+    .highlight-card:hover { transform: translateY(-4px); box-shadow: 0 18px 36px #1c3b3612; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; }
+    .card-no { color: #5f7a73; font: 600 12px 'Manrope', sans-serif; }
+    .card-icon { width: 41px; height: 41px; display: grid; place-items: center; border-radius: 12px; background: #e3efec; color: #2e5a54; }
+    .card-icon svg { width: 20px; height: 20px; }
+    .highlight-card h3 { font-size: 18px; line-height: 1.5; margin: 25px 0 8px; letter-spacing: -.025em; }
+    .highlight-card p { color: var(--muted); font-size: 12px; line-height: 1.9; margin: 0; }
+    .card-tag { margin-top: auto; padding-top: 20px; color: #2e7467; font-size: 10px; font-weight: 600; }
+
+    .experience { background: var(--paper); }
+    .timeline { border-right: 1px solid #c3d5d0; margin-right: 8px; padding-right: 31px; }
+    .job { position: relative; display: grid; grid-template-columns: 220px 1fr; gap: 34px; padding: 0 0 39px; }
+    .job:last-child { padding-bottom: 0; }
+    .job::before { content: ''; position: absolute; width: 11px; height: 11px; top: 8px; right: -37px; border-radius: 50%; background: var(--spark); box-shadow: 0 0 0 5px var(--paper); }
+    .job-date { color: #5a706b; font: 600 11px 'Manrope', sans-serif; padding-top: 5px; }
+    .job h3 { margin: 0; font-size: 17px; line-height: 1.5; }
+    .job-company { color: #2e6f64; font-size: 12px; font-weight: 600; margin-top: 4px; }
+    .job ul { padding: 0 17px 0 0; margin: 11px 0 0; color: var(--muted); font-size: 12px; }
+    .job li { padding-right: 2px; margin: 3px 0; }
+
+    .education { background: #e8f0ee; }
+    .edu-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .edu-card { padding: 25px 27px; background: white; border: 1px solid #dbe6e3; border-radius: var(--radius); }
+    .edu-card.featured { background: var(--deep); color: white; border-color: var(--deep); }
+    .edu-label { color: #5a706b; font-size: 10px; font-weight: 600; }
+    .featured .edu-label { color: var(--accent-soft); }
+    .edu-card h3 { font-size: 17px; line-height: 1.6; margin: 10px 0 4px; }
+    .edu-card p { color: var(--muted); margin: 0; font-size: 12px; }
+    .featured p { color: #c3d8d2; }
+    .edu-year { margin-top: 22px; display: block; color: #5f7a73; font: 600 11px 'Manrope', sans-serif; }
+    .featured .edu-year { color: #a9d6cc; }
+    .cert-list { display: grid; gap: 12px; margin-top: 18px; }
+    .cert { display: flex; gap: 13px; align-items: start; }
+    .cert-mark { width: 27px; height: 27px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 8px; background: #e3efec; color: #2e5a54; font: 700 10px 'Manrope', sans-serif; }
+    .cert b { display: block; font-size: 12px; }
+    .cert small { color: var(--muted); font-size: 10px; }
+
+    .skills { background: white; }
+    .skill-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 46px; }
+    .skill-group h3 { font-size: 14px; margin: 0 0 15px; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill-tags span { background: var(--paper); border: 1px solid #dbe6e3; border-radius: 8px; padding: 7px 11px; color: #3f5f58; font-size: 11px; }
+
+    .contact { background: var(--deep); color: white; position: relative; overflow: hidden; }
+    .contact::after { content: ''; position: absolute; left: -80px; bottom: -200px; width: 460px; height: 460px; border: 1px solid #a9d6cc22; border-radius: 50%; box-shadow: 0 0 0 45px #a9d6cc09, 0 0 0 90px #a9d6cc07; }
+    .contact-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr auto; gap: 35px; align-items: end; }
+    .contact .section-index { color: var(--accent-soft); }
+    .contact h2 { max-width: 540px; }
+    .contact p { max-width: 490px; color: #c3d8d2; font-size: 13px; margin: 14px 0 0; }
+    .contact-links { display: grid; gap: 10px; min-width: 280px; }
+    .contact-link { border: 1px solid #46655f; border-radius: 11px; padding: 11px 14px; color: #eef6f4; display: flex; justify-content: space-between; align-items: center; gap: 14px; font-size: 11px; transition: border .2s, background .2s; }
+    .contact-link:hover { border-color: #a9d6cc; background: #ffffff0d; }
+    .contact-link small { color: #a9c4bd; display: block; font-size: 9px; }
+    .contact-link b { font-family: 'Manrope', sans-serif; font-weight: 500; direction: ltr; unicode-bidi: isolate; }
+    .contact-arrow { color: var(--spark); font-size: 16px; }
+    footer { background: #142b27; color: #9bb5ae; padding: 22px 0 84px; font-size: 11px; }
+    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+    .footer-row a { color: #d3e4df; }
+    :focus-visible { outline: 2px solid var(--spark); outline-offset: 4px; }
+
+    @media (max-width: 800px) {
+      .wrap { width: min(100% - 36px, var(--page)); }
+      .nav { height: 68px; }
+      .menu-toggle { display: inline-flex; }
+      .navlinks { display: none; position: absolute; top: 68px; right: 0; left: 0; padding: 15px 22px 20px; background: white; flex-direction: column; align-items: stretch; gap: 0; box-shadow: 0 12px 18px #16302c2b; }
+      .navlinks.open { display: flex; }
+      .navlinks a { padding: 9px 0; border-bottom: 1px solid var(--line); }
+      .navlinks .nav-cta { text-align: center; margin-top: 11px; }
+      .hero { min-height: 0; }
+      .hero-grid { grid-template-columns: 1fr; gap: 18px; padding-block: 61px 58px; }
+      .hero-art { min-height: 0; grid-row: 1; justify-self: start; }
+      .hero-logo { width: 300px; margin: -34px -84px; }
+      .hero-copy { max-width: 680px; }
+      .proof-grid { grid-template-columns: repeat(2, 1fr); padding-block: 12px; }
+      .proof-item { padding: 10px 16px; }
+      .proof-item:nth-child(3) { border: 0; }
+      section { padding-block: 68px; }
+      .hero { padding-block: 0; }
+      .about-grid { grid-template-columns: 1fr; gap: 21px; }
+      .cards { grid-template-columns: 1fr 1fr; }
+      .highlight-card:last-child { grid-column: span 2; }
+      .job { grid-template-columns: 155px 1fr; gap: 22px; }
+      .contact-inner { grid-template-columns: 1fr; align-items: start; }
+      .contact-links { min-width: 0; max-width: 430px; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: calc(100% - 34px); }
+      .nav { gap: 10px; }
+      .brand { gap: 7px; font-size: 14px; }
+      .brand-mark { width: 20px; height: 36px; }
+      .brand small { font-size: 7px; letter-spacing: .1em; }
+      .language-toggle { padding: 6px 9px; }
+      .menu-toggle { padding: 6px 8px; }
+      .hero-grid { padding-block: 26px 48px; gap: 14px; }
+      .hero-logo { width: 230px; margin: -26px -66px; }
+      h1 { font-size: 49px; }
+      .role { font-size: 14px; }
+      .hero-copy { font-size: 13px; }
+      .hero-meta { gap: 11px 18px; margin-top: 25px; }
+      .proof-item b { font-size: 20px; }
+      .proof-item span { font-size: 9px; }
+      .section-head { display: block; margin-bottom: 28px; }
+      .section-note { margin-top: 10px; }
+      .about-lead { font-size: 18px; }
+      .cards { grid-template-columns: 1fr; }
+      .highlight-card, .highlight-card:last-child { grid-column: auto; min-height: 235px; }
+      .job { grid-template-columns: 1fr; gap: 5px; padding-bottom: 31px; }
+      .job-date { padding: 0; }
+      .job::before { top: 7px; }
+      .edu-layout { grid-template-columns: 1fr; }
+      .skill-layout { grid-template-columns: 1fr; gap: 27px; }
+      .contact-links { width: 100%; }
+      .footer-row { align-items: start; flex-direction: column; }
+    }
+    html[lang="en"] body { font-family: 'Manrope', 'IBM Plex Sans Arabic', sans-serif; }
+    html[dir="ltr"] .timeline { border-right: 0; border-left: 1px solid #c3d5d0; margin-right: 0; margin-left: 8px; padding-right: 0; padding-left: 31px; }
+    html[dir="ltr"] .job::before { right: auto; left: -37px; }
+    html[dir="ltr"] .job ul { padding-right: 0; padding-left: 17px; }
+    html[dir="ltr"] .job li { padding-right: 0; padding-left: 2px; }
+    @media (max-width: 800px) { .language-toggle { margin-inline-start: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="محمد أمين، إلى بداية الصفحة"><img class="brand-mark" src="assets/ma-logo.svg" alt="" width="24" height="43"><span class="brand-copy"><span class="brand-name">محمد أمين</span><small>ARCHITECT · PROJECT MANAGER</small></span></a>
+      <button class="language-toggle" type="button" aria-label="Switch page language to English">EN</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">القائمة</button>
+      <nav class="navlinks" id="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#about">نبذة</a>
+        <a href="#highlights">الإنجازات</a>
+        <a href="#experience">الخبرات</a>
+        <a href="#education">التعليم</a>
+        <a class="nav-cta" href="#contact">تواصل معي</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">مهندس معماري ومدير مشاريع معتمد</div>
+          <h1>محمد<br>أمين<span style="color:var(--spark)">.</span></h1>
+          <p class="role">إدارة مشاريع، تجهيزات داخلية، جودة وتسليم</p>
+          <p class="hero-copy">أقود تنفيذ المشاريع المعمارية من التخطيط إلى التسليم، بخبرة ميدانية في السعودية والسودان وتركيز خاص على مشاريع التجديد والتجهيز في المنشآت الصحية.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#highlights">استكشف الإنجازات <span aria-hidden="true">↙</span></a>
+            <a class="button button-ghost" href="#contact">ابدأ التواصل <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>الرياض، المملكة العربية السعودية</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>العربية والإنجليزية</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="شعار محمد أمين المتحرك" role="img">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/ma-logo-still.svg">
+            <img class="hero-logo" src="assets/ma-logo-animated.gif" alt="" width="1080" height="1080">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <div class="proofbar" aria-label="ملخص مهني">
+      <div class="wrap proof-grid">
+        <div class="proof-item"><b>11<span style="color:var(--spark)">+</span></b><span>عامًا في تنفيذ المشاريع</span></div>
+        <div class="proof-item"><b>2</b><span>سوقان مهنيان، السعودية والسودان</span></div>
+        <div class="proof-item"><b>PMP®</b><span>محترف إدارة مشاريع معتمد</span></div>
+        <div class="proof-item"><b>SCE</b><span>عضوية الهيئة السعودية للمهندسين</span></div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-index">01 / نبذة</div><h2>هندسة دقيقة.<br>تنفيذ يمكن الاعتماد عليه.</h2></div>
+          <p class="section-note">من قراءة المخطط إلى إغلاق الملاحظات، أعمل على ربط التفاصيل المعمارية بواقع الموقع ومتطلبات العميل.</p>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead">معماري ومدير مشاريع معتمد، أمتلك خبرة ميدانية تمتد لأكثر من 11 عامًا في الإشراف على أعمال البناء والتجديد والتجهيز الداخلي.</p>
+          <div>
+            <p class="about-detail">شملت خبرتي العمل داخل منشأة صحية قائمة، مع تنسيق المقاولين والتخصصات المختلفة ومتابعة الجودة والسلامة والبرنامج. أراجع المخططات التنفيذية والمواد وطرق العمل، وأتابع الفحص والتشغيل ومعالجة الملاحظات حتى التسليم.</p>
+            <div class="credential-row"><span class="pill">PMP®</span><span class="pill">عضوية الهيئة السعودية للمهندسين</span><span class="pill">إدارة مواقع ومقاولين</span><span class="pill">QA/QC والتسليم</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights" id="highlights">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-index">02 / نماذج من العمل</div><h2>إنجازات مرتبطة<br>بأثر المشروع.</h2></div>
+          <p class="section-note">أمثلة مختارة من نطاق المسؤوليات والمشاريع الواردة في السيرة المهنية.</p>
+        </div>
+        <div class="cards">
+          <article class="highlight-card">
+            <div class="card-top"><span class="card-no">01 — HEALTHCARE</span><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16M2 21h20M9 21v-5h6v5M12 7v5m-2.5-2.5h5"/></svg></span></div>
+            <h3>تجديدات في منشأة صحية قائمة</h3>
+            <p>إشراف يومي على أعمال التجديد والتأهيل داخل مدينة الملك فهد الطبية، من التخطيط ومتابعة المقاولين حتى الفحوصات والتسليم.</p>
+            <span class="card-tag">إدارة الموقع · الجودة · التنسيق</span>
+          </article>
+          <article class="highlight-card">
+            <div class="card-top"><span class="card-no">02 — FIT-OUT</span><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V5l7-3 7 3v16M9 8h2m2 0h2m-6 4h2m2 0h2m-5 9v-4h4v4"/></svg></span></div>
+            <h3>تصميم وتجهيز مرافق الرعاية</h3>
+            <p>قيادة التصميم المعماري والتجهيز الداخلي، بما يشمل المخططات وتوزيع الأثاث والمعدات الطبية والعروض ثلاثية الأبعاد.</p>
+            <span class="card-tag">التصميم · BOQ · العروض الفنية</span>
+          </article>
+          <article class="highlight-card">
+            <div class="card-top"><span class="card-no">03 — DELIVERY</span><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m4 12 5 5L20 6"/><path d="M21 12a9 9 0 1 1-2.64-6.36"/></svg></span></div>
+            <h3>ضبط الجودة وإغلاق الملاحظات</h3>
+            <p>تنسيق تخصصات MEP مع الأعمال المعمارية، ومعالجة العيوب ومتابعة الإجراءات التصحيحية وصولًا إلى التشغيل والتسليم.</p>
+            <span class="card-tag">الفحص · التشغيل · التسليم</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-index">03 / المسار المهني</div><h2>خبرة تتطور<br>مع كل مرحلة.</h2></div>
+          <p class="section-note">أدوار في إدارة المشاريع والهندسة والتصميم، ضمن قطاعات ومواقع متعددة.</p>
+        </div>
+        <div class="timeline">
+          <article class="job">
+            <div class="job-date">May 2025 — Present</div>
+            <div><h3>مدير تطوير أعمال ومشاريع</h3><div class="job-company">شركة المنصات التقنية (TPCO) · الرياض</div><ul><li>إشراف على أعمال المواقع والتجهيز لمشاريع منشآت صحية ومتابعتها حتى التسليم.</li><li>إدارة التصميم والعروض الفنية والتكاليف والعقود، إلى جانب تطوير الأعمال.</li></ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Mar 2023 — Apr 2025</div>
+            <div><h3>مدير مشروع</h3><div class="job-company">سعد الرياض للمقاولات · الرياض</div><ul><li>قيادة الإشراف الميداني على أعمال التجديد والتأهيل في مدينة الملك فهد الطبية.</li><li>متابعة المقاولين والمخططات التنفيذية وتنسيق MEP والجودة والتشغيل والتسليم.</li></ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Sep 2022 — Mar 2023</div>
+            <div><h3>مهندس تصميم ومبيعات</h3><div class="job-company">Tanatel / Space &amp; Co. · الرياض</div><ul><li>رفع المواقع وإعداد مخططات حسب الواقع وتصميمات ثنائية وثلاثية الأبعاد.</li><li>تنسيق التنفيذ بين العميل والمصنع حتى التركيب.</li></ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Aug 2018 — Sep 2022</div>
+            <div><h3>مدير مشروع</h3><div class="job-company">Square One Engineering · الخرطوم</div><ul><li>إدارة فرق الموقع والمقاولين ومتابعة التكلفة والجدول وأعمال التشطيبات.</li><li>إعداد جداول الكميات ووثائق المناقصات ومتابعة التصاريح والاعتمادات.</li></ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Feb 2018 — Nov 2018</div>
+            <div><h3>مهندس مشروع</h3><div class="job-company">CY Architecture · الخرطوم</div><ul><li>متابعة سير الموقع وتقدم المقاولين وتحديث الجداول مع طلبات التغيير.</li></ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Nov 2016 — Dec 2017</div>
+            <div><h3>مهندس معماري</h3><div class="job-company">Deltayapi Developed Projects · الخرطوم</div><ul><li>تصميم معماري وداخلي وتصوير مرئي، مع مساندة إدارة المشروع في الموقع.</li></ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Sep 2015 — Aug 2016</div>
+            <div><h3>مهندس معماري مبتدئ</h3><div class="job-company">Sanan for Promoting Investment &amp; Business · الخرطوم</div><ul><li>مساهمة في مراحل التصميم المعماري ومساندة الإشراف على الموقع.</li></ul></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="education" id="education">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-index">04 / التعليم والاعتمادات</div><h2>أساس أكاديمي<br>واعتمادات مهنية.</h2></div>
+        </div>
+        <div class="edu-layout">
+          <article class="edu-card featured">
+            <span class="edu-label">التعليم الجامعي</span>
+            <h3>بكالوريوس العمارة</h3>
+            <p>كلية العمارة، جامعة الخرطوم</p>
+            <span class="edu-year">2010 — 2015</span>
+          </article>
+          <article class="edu-card">
+            <span class="edu-label">الشهادات والعضويات المهنية</span>
+            <div class="cert-list">
+              <div class="cert"><span class="cert-mark">PMP</span><div><b>محترف إدارة المشاريع (PMP®)</b><small>معهد إدارة المشاريع · سارية حتى سبتمبر 2028</small></div></div>
+              <div class="cert"><span class="cert-mark">SCE</span><div><b>مهندس معماري معتمد</b><small>الهيئة السعودية للمهندسين</small></div></div>
+              <div class="cert"><span class="cert-mark">SEC</span><div><b>مهندس خريج معتمد</b><small>المجلس الهندسي السوداني · منذ 2018</small></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-index">05 / المهارات</div><h2>الأدوات التي تدعم<br>القرار والتنفيذ.</h2></div>
+        </div>
+        <div class="skill-layout">
+          <div class="skill-group"><h3>التصميم والتوثيق</h3><div class="skill-tags"><span>AutoCAD</span><span>Revit</span><span>ArchiCAD</span><span>3ds Max</span><span>Lumion</span><span>D5 Render</span><span>Adobe Photoshop</span></div></div>
+          <div class="skill-group"><h3>إدارة المشاريع والعمل</h3><div class="skill-tags"><span>Microsoft Project</span><span>Excel</span><span>Word</span><span>PowerPoint</span><span>Google Drive</span><span>إدارة التكلفة</span><span>الجودة والسلامة</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <div class="section-index">06 / تواصل</div>
+          <h2>لنتحدث عن مشروعك القادم.</h2>
+          <p>للتواصل المهني أو مناقشة فرص التعاون، استخدم القناة الأنسب لك.</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-link" href="tel:+966551890841"><span><small>اتصال مباشر</small><b>+966 55 189 0841</b></span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+          <a class="contact-link" href="mailto:m1993@outlook.com"><span><small>البريد الإلكتروني</small><b>m1993@outlook.com</b></span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/mohamed-amin-salah" target="_blank" rel="noopener noreferrer"><span><small>الملف المهني</small><b>LinkedIn</b></span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><span>© محمد أمين · سيرة مهنية</span><div><a href="#home">العودة إلى الأعلى ↑</a></div></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.navlinks');
+    const languageButton = document.querySelector('.language-toggle');
+    const translations = {
+      en: {
+        '.menu-toggle': ['Menu'],
+        '.navlinks a': ['About', 'Highlights', 'Experience', 'Education', 'Contact'],
+        '.eyebrow': ['Certified Architect & Project Manager'],
+        '.role': ['Project Management, Fit-Out, Quality & Handover'],
+        '.hero-copy': ['I lead architectural projects from planning through handover, drawing on hands-on experience in Saudi Arabia and Sudan, with a focus on renovation and fit-out work in healthcare facilities.'],
+        '.hero-actions a': ['Explore highlights <span aria-hidden="true">↙</span>', 'Get in touch <span aria-hidden="true">↗</span>'],
+        '.proof-item > span': ['Years delivering projects', 'Professional markets: Saudi Arabia & Sudan', 'Project Management Professional', 'Saudi Council of Engineers membership'],
+        '.section-index': ['01 / ABOUT', '02 / SELECTED WORK', '03 / CAREER', '04 / EDUCATION & CREDENTIALS', '05 / SKILLS', '06 / CONTACT'],
+        '.section-head h2': ['Built with care.<br>Delivered with confidence.', 'Project work<br>with a clear impact.', 'Experience built<br>at every stage.', 'Academic foundation<br>and professional credentials.', 'Tools for better<br>decisions and delivery.'],
+        '.section-note': ['From reviewing drawings to closing site observations, I connect architectural details with site conditions and client requirements.', 'Selected examples of responsibilities and projects described in the professional CV.', 'Roles in project management, engineering and design across different sectors and locations.'],
+        '.about-lead': ['Architect and certified project manager with more than 11 years of hands-on experience supervising construction, renovation and interior fit-out work.'],
+        '.about-detail': ['My experience includes work inside an operating healthcare facility, coordinating contractors and disciplines while monitoring quality, safety and schedule. I review shop drawings, materials and work methods, then follow inspections, commissioning and corrective actions through handover.'],
+        '.pill': ['PMP®', 'Saudi Council of Engineers', 'Site & Contractor Management', 'QA/QC & Handover'],
+        '.highlight-card h3': ['Renovation in an Operating Hospital', 'Healthcare Design & Fit-Out', 'Quality Close-Out & Handover'],
+        '.highlight-card p': ['Day-to-day supervision of renovation and rehabilitation work at King Fahad Medical City, from planning and contractor coordination through inspections and handover.', 'Led architectural design and interior fit-out, including floor plans, furniture and medical equipment layouts, and 3D presentations.', 'Coordinated MEP disciplines with architectural work, addressed defects and tracked corrective actions through commissioning and handover.'],
+        '.card-tag': ['Site management · Quality · Coordination', 'Design · BOQ · Technical offers', 'Inspection · Commissioning · Handover'],
+        '.job h3': ['Business Development & Projects Manager', 'Project Manager', 'Design & Sales Engineer', 'Project Manager', 'Project Engineer', 'Project Architect', 'Junior Architect'],
+        '.job-company': ['Technical Platforms Co. (TPCO) · Riyadh', 'Saad Al-Riyadh Contracting · Riyadh', 'Tanatel / Space & Co. · Riyadh', 'Square One Engineering · Khartoum', 'CY Architecture · Khartoum', 'Deltayapi Developed Projects · Khartoum', 'Sanan for Promoting Investment & Business · Khartoum'],
+        '.job li': ['Supervised site and fit-out work on healthcare facility projects through handover.', 'Led design, technical offers, estimates and contracts alongside business development.', 'Led site supervision for renovation and rehabilitation work at King Fahad Medical City.', 'Monitored contractors, shop drawings, MEP coordination, quality, commissioning and handover.', 'Surveyed sites and prepared as-built drawings and 2D and 3D designs.', 'Coordinated delivery between clients and the factory through installation.', 'Managed site teams and contractors; monitored costs, schedules and finishing work.', 'Prepared BOQs and tender documents and followed permits and approvals.', 'Monitored site workflow and contractor progress, updating schedules for change requests.', 'Delivered architectural and interior design and visualization, while supporting project management on site.', 'Contributed to architectural design stages and supported site supervision.'],
+        '.edu-label': ['University education', 'Professional certifications & memberships'],
+        '.edu-card h3': ['Bachelor of Architecture'],
+        '.edu-card.featured p': ['Faculty of Architecture, University of Khartoum'],
+        '.cert b': ['Project Management Professional (PMP®)', 'Certified Architect', 'Certified Graduate Engineer'],
+        '.cert small': ['Project Management Institute · Valid through September 2028', 'Saudi Council of Engineers', 'Sudanese Engineering Council · Since 2018'],
+        '.skill-group h3': ['Design & Documentation', 'Project Management & Office Tools'],
+        '.skill-tags span': ['AutoCAD', 'Revit', 'ArchiCAD', '3ds Max', 'Lumion', 'D5 Render', 'Adobe Photoshop', 'Microsoft Project', 'Excel', 'Word', 'PowerPoint', 'Google Drive', 'Cost Management', 'Quality & Safety'],
+        '.contact h2': ['Let’s talk about your next project.'],
+        '.contact p': ['For professional inquiries or collaboration, choose the contact option that works best for you.'],
+        '.contact-link small': ['Phone', 'Email', 'Professional profile'],
+        '.footer-row span': ['© Mohamed Amin · Professional profile'],
+        '.footer-row a': ['Back to top ↑']
+      }
+    };
+    const arabicCopy = new Map();
+    for (const selector of Object.keys(translations.en)) {
+      arabicCopy.set(selector, Array.from(document.querySelectorAll(selector), node => node.innerHTML));
+    }
+    function setLanguage(language) {
+      const english = language === 'en';
+      document.documentElement.lang = english ? 'en' : 'ar';
+      document.documentElement.dir = english ? 'ltr' : 'rtl';
+      for (const [selector, englishValues] of Object.entries(translations.en)) {
+        const nodes = document.querySelectorAll(selector);
+        nodes.forEach((node, index) => {
+          const value = english ? englishValues[index] : arabicCopy.get(selector)[index];
+          if (value !== undefined) node.innerHTML = value;
+        });
+      }
+      document.querySelector('.hero-meta span').lastChild.textContent = english ? 'Riyadh, Saudi Arabia' : 'الرياض، المملكة العربية السعودية';
+      document.querySelectorAll('.hero-meta span')[1].lastChild.textContent = english ? 'Arabic & English' : 'العربية والإنجليزية';
+      document.querySelector('.brand').innerHTML = english
+        ? '<img class="brand-mark" src="assets/ma-logo.svg" alt="" width="24" height="43"><span class="brand-copy"><span class="brand-name">Eng. Mohamed Amin</span><small>ARCHITECT · PROJECT MANAGER</small></span>'
+        : '<img class="brand-mark" src="assets/ma-logo.svg" alt="" width="24" height="43"><span class="brand-copy"><span class="brand-name">محمد أمين</span><small>ARCHITECT · PROJECT MANAGER</small></span>';
+      document.querySelector('.hero h1').innerHTML = english
+        ? 'Eng. Mohamed<br>Amin<span style="color:var(--spark)">.</span>'
+        : 'محمد<br>أمين<span style="color:var(--spark)">.</span>';
+      document.querySelector('.footer-row span').textContent = english ? '© Eng. Mohamed Amin · Professional profile' : '© محمد أمين · سيرة مهنية';
+      document.querySelector('.proofbar').setAttribute('aria-label', english ? 'Professional summary' : 'ملخص مهني');
+      document.querySelector('.navlinks').setAttribute('aria-label', english ? 'Main navigation' : 'التنقل الرئيسي');
+      document.querySelector('.hero-art').setAttribute('aria-label', english ? 'Mohamed Amin animated MA logo' : 'شعار محمد أمين المتحرك');
+      document.querySelector('.brand').setAttribute('aria-label', english ? 'Mohamed Amin, back to top' : 'محمد أمين، إلى بداية الصفحة');
+      document.querySelector('.language-toggle').textContent = english ? 'عربي' : 'EN';
+      document.querySelector('.language-toggle').setAttribute('aria-label', english ? 'تغيير لغة الصفحة إلى العربية' : 'Switch page language to English');
+      document.title = english ? 'Eng. Mohamed Amin | Architect & Project Manager' : 'محمد أمين | مهندس معماري ومدير مشاريع';
+      document.querySelector('meta[name="description"]').content = english
+        ? 'Professional profile of Eng. Mohamed Amin, architect and project manager with experience in project management, fit-out and healthcare facilities.'
+        : 'السيرة المهنية للمهندس المعماري ومدير المشاريع محمد أمين، بخبرة في الإشراف على المشاريع والتجهيزات الداخلية والمنشآت الصحية.';
+      languageButton.setAttribute('aria-pressed', String(english));
+      try { localStorage.setItem('mohamed-amin-language', language); } catch {}
+    }
+    menuButton.addEventListener('click', () => {
+      const isOpen = navigation.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+    });
+    languageButton.addEventListener('click', () => setLanguage(document.documentElement.lang === 'ar' ? 'en' : 'ar'));
+    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navigation.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+    let savedLanguage = 'en';
+    try {
+      const savedLanguagePreference = localStorage.getItem('mohamed-amin-language');
+      if (savedLanguagePreference === 'ar' || savedLanguagePreference === 'en') savedLanguage = savedLanguagePreference;
+    } catch {}
+    setLanguage(savedLanguage);
+
+    function readManagerData(key, fallback) {
+      try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; }
+    }
+    function appendManagerEntries() {
+      const extraHighlights = readManagerData('mohamed-amin-highlights', []);
+      const cardContainer = document.querySelector('.cards');
+      extraHighlights.forEach((item, index) => {
+        const card = document.createElement('article');
+        card.className = 'highlight-card';
+        const top = document.createElement('div'); top.className = 'card-top';
+        const number = document.createElement('span'); number.className = 'card-no'; number.textContent = `${String(index + 4).padStart(2, '0')} — PROJECT`;
+        const icon = document.createElement('span'); icon.className = 'card-icon'; icon.textContent = '↗';
+        top.append(number, icon);
+        const title = document.createElement('h3'); title.textContent = item.title || '';
+        const description = document.createElement('p'); description.textContent = item.description || '';
+        const tag = document.createElement('span'); tag.className = 'card-tag'; tag.textContent = item.tag || '';
+        card.append(top, title, description, tag); cardContainer.append(card);
+      });
+      const extraExperience = readManagerData('mohamed-amin-experience', []);
+      const timeline = document.querySelector('.timeline');
+      extraExperience.forEach(item => {
+        const job = document.createElement('article'); job.className = 'job';
+        const date = document.createElement('div'); date.className = 'job-date'; date.textContent = item.period || '';
+        const details = document.createElement('div');
+        const role = document.createElement('h3'); role.textContent = item.title || '';
+        const company = document.createElement('div'); company.className = 'job-company'; company.textContent = item.company || '';
+        const list = document.createElement('ul'); const description = document.createElement('li'); description.textContent = item.description || '';
+        list.append(description); details.append(role, company, list); job.append(date, details); timeline.append(job);
+      });
+    }
+    function applyManagerSettings() {
+      const settings = readManagerData('mohamed-amin-admin-settings', {});
+      // [accent on light backgrounds, accent on dark backgrounds]; unknown or older values keep the brand green
+      const palette = { teal: ['#1f6f6a', '#9fdcd3'], bronze: ['#80562a', '#e6c79f'] };
+      const accent = palette[settings.accent];
+      if (accent) {
+        document.documentElement.style.setProperty('--accent', accent[0]);
+        document.documentElement.style.setProperty('--accent-soft', accent[1]);
+      }
+      const visibility = settings.visibility || {};
+      for (const id of ['about', 'highlights', 'experience', 'education', 'skills']) {
+        const section = document.getElementById(id);
+        if (section && visibility[id] === false) section.hidden = true;
+      }
+    }
+    applyManagerSettings();
+    appendManagerEntries();
+  </script>
+</body>
+</html>
