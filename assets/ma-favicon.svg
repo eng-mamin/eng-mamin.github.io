@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 0 900 900">
+  <defs>
+    <clipPath id="logo-rounded-corners">
+      <rect x="0" y="0" width="500" height="900" rx="48" ry="48" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#logo-rounded-corners)" fill="#2E5A54">
+    
+    <polygon points="0,0 500,0 250,433" />
+    
+    <polygon points="0,120 250,553 500,120 500,240 119,900 0,900" />
+    
+    <polygon points="500,360 500,690 385,690 338,770 500,770 500,900 188,900" />
+  </g>
+</svg>
