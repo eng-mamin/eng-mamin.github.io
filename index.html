@@ -50,8 +50,8 @@
     .brand { display: flex; align-items: center; gap: 11px; font-size: 17px; font-weight: 700; letter-spacing: -.03em; white-space: nowrap; }
     .brand-mark { display: block; width: 24px; height: 43px; flex: 0 0 auto; object-fit: contain; }
     .brand-copy { display: block; }
-    .brand-name { display: block; }
-    .brand small { display: block; margin-top: -7px; color: #5a706b; font: 10px 'Manrope', sans-serif; direction: ltr; letter-spacing: .16em; }
+    .brand-name { display: block; line-height: 1.35; }
+    .brand small { display: block; margin-top: 3px; color: #5a706b; font: 10px 'Manrope', sans-serif; direction: ltr; letter-spacing: .16em; }
     .navlinks { display: flex; align-items: center; gap: 29px; color: #3f5f58; font-size: 13px; }
     .navlinks a { transition: color .2s; }
     .navlinks a:hover, .navlinks a:focus-visible { color: var(--accent); }
@@ -61,27 +61,27 @@
     .language-toggle { margin-inline-start: auto; border: 1px solid #b9cbc6; border-radius: 999px; padding: 7px 12px; background: transparent; color: var(--ink); cursor: pointer; font: 600 11px 'Manrope', sans-serif; }
     .language-toggle:hover { border-color: var(--accent); color: var(--accent); }
 
-    .hero { position: relative; overflow: hidden; background: linear-gradient(160deg, #e3efec, #f3f8f6 62%); color: var(--ink); min-height: 608px; display: flex; align-items: center; }
-    .hero::before { position: absolute; content: ''; width: 520px; height: 520px; border: 1px solid rgba(46,90,84,.1); border-radius: 50%; left: -150px; top: -250px; box-shadow: 0 0 0 52px rgba(46,90,84,.03), 0 0 0 104px rgba(46,90,84,.022); }
+    .hero { position: relative; overflow: hidden; background: linear-gradient(160deg, #1c3b36, #10241f 70%); color: white; min-height: 608px; display: flex; align-items: center; }
+    .hero::before { position: absolute; content: ''; width: 520px; height: 520px; border: 1px solid rgba(169,214,204,.12); border-radius: 50%; left: -150px; top: -250px; box-shadow: 0 0 0 52px rgba(169,214,204,.035), 0 0 0 104px rgba(169,214,204,.025); }
     .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 42px; padding-block: 79px 92px; position: relative; z-index: 1; }
-    .eyebrow { color: var(--accent); font-size: 12px; font-weight: 600; letter-spacing: .04em; display: flex; align-items: center; gap: 11px; }
+    .eyebrow { color: var(--accent-soft); font-size: 12px; font-weight: 600; letter-spacing: .04em; display: flex; align-items: center; gap: 11px; }
     .eyebrow::before { content: ''; display: inline-block; width: 28px; height: 1px; background: var(--spark); }
     h1 { margin: 18px 0 12px; font-size: clamp(46px, 6.3vw, 75px); line-height: 1.17; letter-spacing: -.055em; }
-    .role { color: #3f5f58; font-size: 17px; font-weight: 500; margin: 0 0 20px; }
-    .hero-copy { color: var(--muted); font-size: 15px; line-height: 2; max-width: 580px; margin: 0; }
+    .role { color: #d3e4df; font-size: 17px; font-weight: 500; margin: 0 0 20px; }
+    .hero-copy { color: #b5ccc6; font-size: 15px; line-height: 2; max-width: 580px; margin: 0; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
     .button { display: inline-flex; align-items: center; gap: 10px; border-radius: 999px; padding: 11px 20px; font-size: 13px; font-weight: 600; transition: transform .2s, background .2s; }
     .button:hover { transform: translateY(-2px); }
-    .button-primary { background: var(--accent); color: white; }
-    .button-primary:hover { background: var(--deep); }
-    .button-ghost { border: 1px solid #9db8b1; color: var(--ink); }
-    .button-ghost:hover { background: rgba(46,90,84,.08); }
-    .hero-meta { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 39px; color: var(--muted); font-size: 12px; }
+    .button-primary { background: var(--accent-soft); color: #10241f; }
+    .button-primary:hover { background: #cdeae3; }
+    .button-ghost { border: 1px solid rgba(255,255,255,.34); color: white; }
+    .button-ghost:hover { background: rgba(255,255,255,.09); }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 39px; color: #b5ccc6; font-size: 12px; }
     .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
     .hero-meta svg { color: var(--spark); width: 15px; height: 15px; }
     .hero-art { min-height: 380px; position: relative; display: grid; place-items: center; }
     /* The GIF has wide transparent margins, so it is drawn larger than its column and pulled in. */
-    .hero-logo { display: block; width: 540px; max-width: none; height: auto; margin: -60px; }
+    .hero-logo { display: block; filter: brightness(2.35) saturate(.55); /* lightens the brand green so it reads on the dark hero */ width: 540px; max-width: none; height: auto; margin: -60px; }
 
     .proofbar { background: white; border-bottom: 1px solid var(--line); }
     .proof-grid { min-height: 112px; display: grid; grid-template-columns: repeat(4, 1fr); align-items: center; }
@@ -266,6 +266,7 @@
         <div class="hero-art" aria-label="شعار محمد أمين المتحرك" role="img">
           <picture>
             <source media="(prefers-reduced-motion: reduce)" srcset="assets/ma-logo-still.svg">
+            <source type="image/webp" srcset="assets/ma-logo-animated.webp">
             <img class="hero-logo" src="assets/ma-logo-animated.gif" alt="" width="1080" height="1080">
           </picture>
         </div>
